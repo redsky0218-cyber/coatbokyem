@@ -5375,6 +5375,15 @@
         "OKTA",
         "ZS"
       ]
+    },
+    "xboxseriespcgtavi": {
+      "name": "Xbox Series 게임의 PC 호환성 레이어 개발 (GTA VI 중심)",
+      "first_seen": "2026-11-29",
+      "tickers": [
+        "AMD",
+        "INTC",
+        "NVDA"
+      ]
     }
   },
   "seen_tech": {
@@ -11624,6 +11633,38 @@
     },
     "n00nstateswithlayeredsemiconductors": {
       "term": "N00N states with layered semiconductors",
+      "first_seen": "2026-11-29"
+    },
+    "xboxseriescompatibilitylayer": {
+      "term": "Xbox Series compatibility layer",
+      "first_seen": "2026-11-29"
+    },
+    "supergameagent": {
+      "term": "Super Game Agent",
+      "first_seen": "2026-11-29"
+    },
+    "llmasm": {
+      "term": "llm.asm",
+      "first_seen": "2026-11-29"
+    },
+    "iosaccessorylevellocationsimulatorreloc": {
+      "term": "iOS accessory-level location simulator (Reloc)",
+      "first_seen": "2026-11-29"
+    },
+    "100xengineerskill": {
+      "term": "100x engineer skill",
+      "first_seen": "2026-11-29"
+    },
+    "windowsmicaacrylicbackdropcustomizer": {
+      "term": "Windows Mica/Acrylic backdrop customizer",
+      "first_seen": "2026-11-29"
+    },
+    "aiagentmessaging": {
+      "term": "AI Agent messaging",
+      "first_seen": "2026-11-29"
+    },
+    "claudeagentsforpuzzleresearch": {
+      "term": "Claude agents for puzzle research",
       "first_seen": "2026-11-29"
     }
   }
