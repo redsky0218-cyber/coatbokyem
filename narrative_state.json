@@ -5394,6 +5394,22 @@
         "INTC",
         "MRVL"
       ]
+    },
+    "homomorphicencryptionllm": {
+      "name": "동형 암호화(Homomorphic Encryption)를 활용한 LLM 추론",
+      "first_seen": "2026-12-01",
+      "tickers": [
+        "IONQ",
+        "GOOGL",
+        "MSFT"
+      ]
+    },
+    "nvidiartxxbox": {
+      "name": "NVIDIA RTX 기반 Xbox 에뮬레이션/호환성 레이어",
+      "first_seen": "2026-12-01",
+      "tickers": [
+        "NVDA"
+      ]
     }
   },
   "seen_tech": {
@@ -11700,6 +11716,22 @@
     "memorytaggingextensionmte": {
       "term": "Memory Tagging Extension (MTE)",
       "first_seen": "2026-11-30"
+    },
+    "latticecryptography": {
+      "term": "Lattice Cryptography",
+      "first_seen": "2026-12-01"
+    },
+    "homomorphicencryptionhe": {
+      "term": "Homomorphic Encryption (HE)",
+      "first_seen": "2026-12-01"
+    },
+    "aigameagent": {
+      "term": "AI Game Agent",
+      "first_seen": "2026-12-01"
+    },
+    "clairicsystemoneextractionmodels": {
+      "term": "Clairic System One Extraction Models",
+      "first_seen": "2026-12-01"
     }
   }
 }
