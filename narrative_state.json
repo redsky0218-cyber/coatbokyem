@@ -5410,6 +5410,14 @@
       "tickers": [
         "NVDA"
       ]
+    },
+    "z2rammemorytechnology": {
+      "name": "Z2RAM Memory Technology",
+      "first_seen": "2026-12-02",
+      "tickers": [
+        "MRVL",
+        "NLST"
+      ]
     }
   },
   "seen_tech": {
@@ -11732,6 +11740,14 @@
     "clairicsystemoneextractionmodels": {
       "term": "Clairic System One Extraction Models",
       "first_seen": "2026-12-01"
+    },
+    "z2ram": {
+      "term": "Z2RAM",
+      "first_seen": "2026-12-02"
+    },
+    "platonicspacehypothesis": {
+      "term": "Platonic Space Hypothesis",
+      "first_seen": "2026-12-02"
     }
   }
 }
