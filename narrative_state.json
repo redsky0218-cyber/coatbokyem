@@ -5418,6 +5418,16 @@
         "MRVL",
         "NLST"
       ]
+    },
+    "postquantumcryptographytransition": {
+      "name": "Post-Quantum Cryptography Transition",
+      "first_seen": "2026-12-04",
+      "tickers": [
+        "NET",
+        "PANW",
+        "CRWD",
+        "QBTS"
+      ]
     }
   },
   "seen_tech": {
@@ -11748,6 +11758,22 @@
     "platonicspacehypothesis": {
       "term": "Platonic Space Hypothesis",
       "first_seen": "2026-12-02"
+    },
+    "softmaxpim": {
+      "term": "SoftmaxPIM",
+      "first_seen": "2026-12-04"
+    },
+    "opticalhopfions": {
+      "term": "Optical hopfions",
+      "first_seen": "2026-12-04"
+    },
+    "iptcd": {
+      "term": "IPTCD",
+      "first_seen": "2026-12-04"
+    },
+    "nirneuromorphicintermediaterepresentation": {
+      "term": "NIR (Neuromorphic Intermediate Representation)",
+      "first_seen": "2026-12-04"
     }
   }
 }
