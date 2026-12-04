@@ -39,7 +39,7 @@
   "zone_m": {
     "CRS": 1,
     "BWXT": 1,
-    "KLAC": 0,
+    "KLAC": 1,
     "TSLA": 0,
     "GOOGL": 1,
     "GLW": 1,
@@ -47,6 +47,6 @@
     "AVGO": 1,
     "AMZN": 0,
     "ADI": 0,
-    "SNDK": 1
+    "SNDK": 0
   }
 }
