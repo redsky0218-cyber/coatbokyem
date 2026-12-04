@@ -5428,6 +5428,15 @@
         "CRWD",
         "QBTS"
       ]
+    },
+    "postquantumcryptographypqctransitionfornetworksecurity": {
+      "name": "Post-Quantum Cryptography (PQC) Transition for Network Security",
+      "first_seen": "2026-12-04",
+      "tickers": [
+        "CRWD",
+        "PANW",
+        "S"
+      ]
     }
   },
   "seen_tech": {
@@ -11773,6 +11782,18 @@
     },
     "nirneuromorphicintermediaterepresentation": {
       "term": "NIR (Neuromorphic Intermediate Representation)",
+      "first_seen": "2026-12-04"
+    },
+    "pqckeyexchange": {
+      "term": "PQC Key Exchange",
+      "first_seen": "2026-12-04"
+    },
+    "modelcontextprotocolmcpserverfor3d": {
+      "term": "Model Context Protocol (MCP) Server for 3D",
+      "first_seen": "2026-12-04"
+    },
+    "postquantumwireguard": {
+      "term": "Post Quantum WireGuard",
       "first_seen": "2026-12-04"
     }
   }
