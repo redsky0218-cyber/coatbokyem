@@ -5437,6 +5437,14 @@
         "PANW",
         "S"
       ]
+    },
+    "postquantumcryptographypqctransition": {
+      "name": "Post-Quantum Cryptography (PQC) Transition",
+      "first_seen": "2026-12-05",
+      "tickers": [
+        "IONQ",
+        "QBTS"
+      ]
     }
   },
   "seen_tech": {
@@ -11795,6 +11803,18 @@
     "postquantumwireguard": {
       "term": "Post Quantum WireGuard",
       "first_seen": "2026-12-04"
+    },
+    "pbqp": {
+      "term": "P=BQP",
+      "first_seen": "2026-12-05"
+    },
+    "tnrctensornetworkreservoircomputer": {
+      "term": "TNRC (Tensor-Network Reservoir Computer)",
+      "first_seen": "2026-12-05"
+    },
+    "celeritas": {
+      "term": "Celeritas",
+      "first_seen": "2026-12-05"
     }
   }
 }
