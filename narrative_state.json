@@ -5445,6 +5445,14 @@
         "IONQ",
         "QBTS"
       ]
+    },
+    "postquantumcryptographypqcmigrationininfrastructure": {
+      "name": "Post-Quantum Cryptography (PQC) Migration in Infrastructure",
+      "first_seen": "2026-12-06",
+      "tickers": [
+        "FTNT",
+        "CRWD"
+      ]
     }
   },
   "seen_tech": {
@@ -11827,6 +11835,14 @@
     "brepmodelingengine": {
       "term": "B-rep modeling engine",
       "first_seen": "2026-12-05"
+    },
+    "fhekernelgenerationacrossgpus": {
+      "term": "FHE Kernel Generation across GPUs",
+      "first_seen": "2026-12-06"
+    },
+    "quasihermitianquantumsensors": {
+      "term": "Quasi-Hermitian Quantum Sensors",
+      "first_seen": "2026-12-06"
     }
   }
 }
