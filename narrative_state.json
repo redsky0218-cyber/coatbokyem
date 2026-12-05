@@ -11815,6 +11815,18 @@
     "celeritas": {
       "term": "Celeritas",
       "first_seen": "2026-12-05"
+    },
+    "p256": {
+      "term": "P-256",
+      "first_seen": "2026-12-05"
+    },
+    "webgpu": {
+      "term": "WebGPU",
+      "first_seen": "2026-12-05"
+    },
+    "brepmodelingengine": {
+      "term": "B-rep modeling engine",
+      "first_seen": "2026-12-05"
     }
   }
 }
