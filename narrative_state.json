@@ -5453,6 +5453,13 @@
         "FTNT",
         "CRWD"
       ]
+    },
+    "p256cryptovulnerabilitypostquantumtransition": {
+      "name": "P-256 Crypto Vulnerability & Post-Quantum Transition",
+      "first_seen": "2026-12-06",
+      "tickers": [
+        "QUBT"
+      ]
     }
   },
   "seen_tech": {
@@ -11842,6 +11849,14 @@
     },
     "quasihermitianquantumsensors": {
       "term": "Quasi-Hermitian Quantum Sensors",
+      "first_seen": "2026-12-06"
+    },
+    "p256vulnerabilitydlpattack": {
+      "term": "P-256 Vulnerability / DLP Attack",
+      "first_seen": "2026-12-06"
+    },
+    "mcpservermodelcontextprotocol": {
+      "term": "MCP Server / Model Context Protocol",
       "first_seen": "2026-12-06"
     }
   }
