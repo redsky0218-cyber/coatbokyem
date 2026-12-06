@@ -5460,6 +5460,24 @@
       "tickers": [
         "QUBT"
       ]
+    },
+    "fhegpuaccelerationkernels": {
+      "name": "FHE GPU Acceleration Kernels",
+      "first_seen": "2026-12-07",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "INTC"
+      ]
+    },
+    "postquantumcryptographysshintegration": {
+      "name": "Post-Quantum Cryptography SSH Integration",
+      "first_seen": "2026-12-07",
+      "tickers": [
+        "CRWD",
+        "PANW",
+        "OKTA"
+      ]
     }
   },
   "seen_tech": {
@@ -11858,6 +11876,18 @@
     "mcpservermodelcontextprotocol": {
       "term": "MCP Server / Model Context Protocol",
       "first_seen": "2026-12-06"
+    },
+    "mldsa87": {
+      "term": "ML-DSA 87",
+      "first_seen": "2026-12-07"
+    },
+    "hubbardholsteinquantumsimulator": {
+      "term": "Hubbard-Holstein Quantum Simulator",
+      "first_seen": "2026-12-07"
+    },
+    "tensornetworkreservoircomputer": {
+      "term": "Tensor-Network Reservoir Computer",
+      "first_seen": "2026-12-07"
     }
   }
 }
