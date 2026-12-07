@@ -5478,6 +5478,13 @@
         "PANW",
         "OKTA"
       ]
+    },
+    "aipoweredcryptographyandnsarestrictions": {
+      "name": "AI-Powered Cryptography and NSA Restrictions",
+      "first_seen": "2026-12-07",
+      "tickers": [
+        "PANW"
+      ]
     }
   },
   "seen_tech": {
@@ -11887,6 +11894,14 @@
     },
     "tensornetworkreservoircomputer": {
       "term": "Tensor-Network Reservoir Computer",
+      "first_seen": "2026-12-07"
+    },
+    "mcpserver": {
+      "term": "MCP Server",
+      "first_seen": "2026-12-07"
+    },
+    "brepmodelingengineinrust": {
+      "term": "B-rep modeling engine in Rust",
       "first_seen": "2026-12-07"
     }
   }
