@@ -5485,6 +5485,22 @@
       "tickers": [
         "PANW"
       ]
+    },
+    "mflashkvandagentdrivenkvcacheoptimization": {
+      "name": "MFlashKV and Agent-Driven KV Cache Optimization",
+      "first_seen": "2026-12-08",
+      "tickers": [
+        "ANET",
+        "NVDA"
+      ]
+    },
+    "bivariatebicyclecodeshighrateqldpcquantumerrorcorrection": {
+      "name": "Bivariate Bicycle Codes & High-Rate qLDPC Quantum Error Correction",
+      "first_seen": "2026-12-08",
+      "tickers": [
+        "IONQ",
+        "QBTS"
+      ]
     }
   },
   "seen_tech": {
@@ -11903,6 +11919,26 @@
     "brepmodelingengineinrust": {
       "term": "B-rep modeling engine in Rust",
       "first_seen": "2026-12-07"
+    },
+    "mflashkv": {
+      "term": "MFlashKV",
+      "first_seen": "2026-12-08"
+    },
+    "bivariatebicyclecodes": {
+      "term": "Bivariate Bicycle Codes",
+      "first_seen": "2026-12-08"
+    },
+    "batchedgroversearch": {
+      "term": "Batched Grover Search",
+      "first_seen": "2026-12-08"
+    },
+    "certifiedtrainingforquantumdecoders": {
+      "term": "Certified Training for Quantum Decoders",
+      "first_seen": "2026-12-08"
+    },
+    "3dbrepmodelingengineforaiagents": {
+      "term": "3D B-rep Modeling Engine for AI Agents",
+      "first_seen": "2026-12-08"
     }
   }
 }
