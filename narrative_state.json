@@ -5501,6 +5501,21 @@
         "IONQ",
         "QBTS"
       ]
+    },
+    "quantumcomputingthreatstocryptographypostquantumcryptographyurgency": {
+      "name": "Quantum Computing Threats to Cryptography & Post-Quantum Cryptography Urgency",
+      "first_seen": "2026-12-10",
+      "tickers": [
+        "IBM",
+        "GOOG"
+      ]
+    },
+    "aidrivenbinaryreverseengineeringdecompilationtools": {
+      "name": "AI-Driven Binary Reverse Engineering & Decompilation Tools",
+      "first_seen": "2026-12-10",
+      "tickers": [
+        "IBM"
+      ]
     }
   },
   "seen_tech": {
@@ -11939,6 +11954,14 @@
     "3dbrepmodelingengineforaiagents": {
       "term": "3D B-rep Modeling Engine for AI Agents",
       "first_seen": "2026-12-08"
+    },
+    "hyperweave": {
+      "term": "HyperWeave",
+      "first_seen": "2026-12-10"
+    },
+    "neuralskeleton": {
+      "term": "NeuralSkeleton",
+      "first_seen": "2026-12-10"
     }
   }
 }
