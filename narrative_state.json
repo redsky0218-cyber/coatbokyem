@@ -5516,6 +5516,22 @@
       "tickers": [
         "IBM"
       ]
+    },
+    "fp4quantizationforllmmemoryefficiency": {
+      "name": "FP4 Quantization for LLM Memory Efficiency",
+      "first_seen": "2026-12-10",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ]
+    },
+    "postquantumcryptographyhybridprotocols": {
+      "name": "Post-Quantum Cryptography Hybrid Protocols",
+      "first_seen": "2026-12-10",
+      "tickers": [
+        "CRWD",
+        "PANW"
+      ]
     }
   },
   "seen_tech": {
@@ -11961,6 +11977,14 @@
     },
     "neuralskeleton": {
       "term": "NeuralSkeleton",
+      "first_seen": "2026-12-10"
+    },
+    "fp4": {
+      "term": "FP4",
+      "first_seen": "2026-12-10"
+    },
+    "mlkem": {
+      "term": "ML-KEM",
       "first_seen": "2026-12-10"
     }
   }
