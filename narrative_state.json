@@ -5532,6 +5532,22 @@
         "CRWD",
         "PANW"
       ]
+    },
+    "molecularqubitson2dmaterials": {
+      "name": "Molecular Qubits on 2D Materials",
+      "first_seen": "2026-12-12",
+      "tickers": [
+        "IBM",
+        "QBTS"
+      ]
+    },
+    "quantumldpccodesonshuttlingspinqubits": {
+      "name": "Quantum LDPC Codes on Shuttling Spin-Qubits",
+      "first_seen": "2026-12-12",
+      "tickers": [
+        "QBTS",
+        "IONQ"
+      ]
     }
   },
   "seen_tech": {
@@ -11986,6 +12002,22 @@
     "mlkem": {
       "term": "ML-KEM",
       "first_seen": "2026-12-10"
+    },
+    "qldpc": {
+      "term": "qLDPC",
+      "first_seen": "2026-12-12"
+    },
+    "neuralquantumstates": {
+      "term": "Neural Quantum States",
+      "first_seen": "2026-12-12"
+    },
+    "dynamicscatteringarray": {
+      "term": "Dynamic Scattering Array",
+      "first_seen": "2026-12-12"
+    },
+    "tiltedvatphotopolymerization": {
+      "term": "Tilted-Vat Photopolymerization",
+      "first_seen": "2026-12-12"
     }
   }
 }
