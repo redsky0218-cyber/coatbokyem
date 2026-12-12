@@ -5548,6 +5548,21 @@
         "QBTS",
         "IONQ"
       ]
+    },
+    "qldpcquantumlowdensityparitycheckcodesforfaulttolerantquantumcomputing": {
+      "name": "qLDPC (Quantum Low-Density Parity-Check) Codes for Fault-Tolerant Quantum Computing",
+      "first_seen": "2026-12-13",
+      "tickers": [
+        "IONQ",
+        "QNT"
+      ]
+    },
+    "coherentcoresimulationccsforquantumdynamics": {
+      "name": "Coherent-Core Simulation (CCS) for Quantum Dynamics",
+      "first_seen": "2026-12-13",
+      "tickers": [
+        "IONQ"
+      ]
     }
   },
   "seen_tech": {
@@ -12018,6 +12033,18 @@
     "tiltedvatphotopolymerization": {
       "term": "Tilted-Vat Photopolymerization",
       "first_seen": "2026-12-12"
+    },
+    "ccs": {
+      "term": "CCS",
+      "first_seen": "2026-12-13"
+    },
+    "tvpp": {
+      "term": "t-VPP",
+      "first_seen": "2026-12-13"
+    },
+    "dsa": {
+      "term": "DSA",
+      "first_seen": "2026-12-13"
     }
   }
 }
