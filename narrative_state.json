@@ -5563,6 +5563,22 @@
       "tickers": [
         "IONQ"
       ]
+    },
+    "hdd": {
+      "name": "하드디스크(HDD) 공급 부족 및 마진 급등",
+      "first_seen": "2026-12-13",
+      "tickers": [
+        "STX",
+        "WDC"
+      ]
+    },
+    "graphenetransistor": {
+      "name": "그래핀 기반 초전도 트랜지스터(Graphene Transistor)",
+      "first_seen": "2026-12-13",
+      "tickers": [
+        "IBM",
+        "INTC"
+      ]
     }
   },
   "seen_tech": {
@@ -12044,6 +12060,18 @@
     },
     "dsa": {
       "term": "DSA",
+      "first_seen": "2026-12-13"
+    },
+    "graphenebasedsuperconductingtransistors": {
+      "term": "Graphene-based Superconducting Transistors",
+      "first_seen": "2026-12-13"
+    },
+    "electromagneticfaultinjectionemfi": {
+      "term": "Electromagnetic Fault Injection (EMFI)",
+      "first_seen": "2026-12-13"
+    },
+    "webcamdatadiode": {
+      "term": "Webcam Data Diode",
       "first_seen": "2026-12-13"
     }
   }
