@@ -5579,6 +5579,22 @@
         "IBM",
         "INTC"
       ]
+    },
+    "quantumcomputingerrorcorrectionstocksmomentum": {
+      "name": "Quantum Computing & Error Correction Stocks Momentum",
+      "first_seen": "2026-12-14",
+      "tickers": [
+        "QUBT",
+        "QBTS",
+        "RGTI"
+      ]
+    },
+    "geothermalenergycleanpowerinfrastructure": {
+      "name": "Geothermal Energy & Clean Power Infrastructure",
+      "first_seen": "2026-12-14",
+      "tickers": [
+        "FRVO"
+      ]
     }
   },
   "seen_tech": {
@@ -12073,6 +12089,18 @@
     "webcamdatadiode": {
       "term": "Webcam Data Diode",
       "first_seen": "2026-12-13"
+    },
+    "axmapproximatemultipliers": {
+      "term": "AxM (Approximate Multipliers)",
+      "first_seen": "2026-12-14"
+    },
+    "neuspineuralsinglepixelimaging": {
+      "term": "NeuSPI (Neural Single-Pixel Imaging)",
+      "first_seen": "2026-12-14"
+    },
+    "ozakiiischeme": {
+      "term": "Ozaki-II Scheme",
+      "first_seen": "2026-12-14"
     }
   }
 }
