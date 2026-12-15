@@ -5595,6 +5595,22 @@
       "tickers": [
         "FRVO"
       ]
+    },
+    "digitbudgetquantizationdbqforhardwiredllminference": {
+      "name": "Digit-Budget Quantization (DBQ) for Hardwired LLM Inference",
+      "first_seen": "2026-12-15",
+      "tickers": [
+        "AMAT",
+        "LRCX"
+      ]
+    },
+    "universalbrainmodelsformultimodalneuroimaging": {
+      "name": "Universal Brain Models for Multimodal Neuroimaging",
+      "first_seen": "2026-12-15",
+      "tickers": [
+        "NUVB",
+        "BCRX"
+      ]
     }
   },
   "seen_tech": {
@@ -12101,6 +12117,18 @@
     "ozakiiischeme": {
       "term": "Ozaki-II Scheme",
       "first_seen": "2026-12-14"
+    },
+    "dbq": {
+      "term": "DBQ",
+      "first_seen": "2026-12-15"
+    },
+    "universalbrainmodel": {
+      "term": "Universal Brain Model",
+      "first_seen": "2026-12-15"
+    },
+    "cnhse": {
+      "term": "cNHSE",
+      "first_seen": "2026-12-15"
     }
   }
 }
