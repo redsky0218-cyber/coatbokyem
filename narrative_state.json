@@ -12156,6 +12156,14 @@
     "paritytimesymmetricbrewstermetasurfaces": {
       "term": "Parity-Time Symmetric Brewster Metasurfaces",
       "first_seen": "2026-12-16"
+    },
+    "geminititanium": {
+      "term": "Gemini Titanium",
+      "first_seen": "2026-12-17"
+    },
+    "qndb": {
+      "term": "QNDB",
+      "first_seen": "2026-12-17"
     }
   }
 }
