@@ -5611,6 +5611,21 @@
         "NUVB",
         "BCRX"
       ]
+    },
+    "computenearmemorycnmresidencypreservingcompilers": {
+      "name": "Compute-Near-Memory (CNM) Residency-Preserving Compilers",
+      "first_seen": "2026-12-16",
+      "tickers": [
+        "MU",
+        "SSNLF"
+      ]
+    },
+    "opticalgroundstationogsmachinelearningscheduling": {
+      "name": "Optical Ground Station (OGS) Machine Learning Scheduling",
+      "first_seen": "2026-12-16",
+      "tickers": [
+        "ASTS"
+      ]
     }
   },
   "seen_tech": {
@@ -12129,6 +12144,18 @@
     "cnhse": {
       "term": "cNHSE",
       "first_seen": "2026-12-15"
+    },
+    "cnmsearch": {
+      "term": "CNMSearch",
+      "first_seen": "2026-12-16"
+    },
+    "shuntedsuperconductingheaternanocryotron": {
+      "term": "Shunted Superconducting Heater Nanocryotron",
+      "first_seen": "2026-12-16"
+    },
+    "paritytimesymmetricbrewstermetasurfaces": {
+      "term": "Parity-Time Symmetric Brewster Metasurfaces",
+      "first_seen": "2026-12-16"
     }
   }
 }
