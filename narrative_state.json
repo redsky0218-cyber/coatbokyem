@@ -5626,6 +5626,13 @@
       "tickers": [
         "ASTS"
       ]
+    },
+    "postquantumcryptography": {
+      "name": "포스트 퀀텀 암호화 (Post-Quantum Cryptography)",
+      "first_seen": "2026-12-17",
+      "tickers": [
+        "BB"
+      ]
     }
   },
   "seen_tech": {
@@ -12163,6 +12170,22 @@
     },
     "qndb": {
       "term": "QNDB",
+      "first_seen": "2026-12-17"
+    },
+    "dirtywrap": {
+      "term": "Dirty Wrap",
+      "first_seen": "2026-12-17"
+    },
+    "acemusicv1flash": {
+      "term": "ACE Music V1 Flash",
+      "first_seen": "2026-12-17"
+    },
+    "postquantumjwt": {
+      "term": "Post-quantum JWT",
+      "first_seen": "2026-12-17"
+    },
+    "sdr32": {
+      "term": "SDR32",
       "first_seen": "2026-12-17"
     }
   }

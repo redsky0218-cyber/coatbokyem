@@ -3194,3 +3194,9 @@
 {"ts": "2026-12-17T03:52:21.030618+09:00", "name": "미국산 온디바이스 메모리 파트너십 확장", "tickers": ["MU", "AAPL"], "stage": "emerging", "confidence": "medium"}
 {"ts": "2026-12-17T03:52:21.030618+09:00", "kind": "tech", "term": "Gemini Titanium", "what": "구글이 새롭게 선보인 프론티어 사이버 방어 및 보안 중심 AI 모델", "market_size": "사이버 보안 시장 약 $2000억 (2025)", "cagr": "연 ~12% (2030년까지)", "tickers": ["GOOG"]}
 {"ts": "2026-12-17T03:52:21.030618+09:00", "kind": "tech", "term": "QNDB", "what": "양자 알고리즘(Grover, HHL 등)과 결합된 양자 네이티브 데이터베이스 엔진 프로토타입", "market_size": "데이터베이스 관리 시스템 시장 약 $800억 (2025)", "cagr": "연 ~15% (2030년까지)", "tickers": []}
+{"ts": "2026-12-17T13:37:01.307953+09:00", "name": "SMR 및 데이터센터 전력 인프라 확대", "tickers": ["FRVO", "WULF", "IREN"], "stage": "emerging", "confidence": "medium"}
+{"ts": "2026-12-17T13:37:01.307953+09:00", "name": "포스트 퀀텀 암호화 (Post-Quantum Cryptography)", "tickers": ["BB"], "stage": "very_early", "confidence": "low"}
+{"ts": "2026-12-17T13:37:01.307953+09:00", "kind": "tech", "term": "Dirty Wrap", "what": "Linux v4.20부터 v7.4-rc6까지 존재하는 모든 커널에서 발생하는 권한 상승 취약점(CVE-2026-145930)", "market_size": "글로벌 사이버 보안 시장 약 $2,000억 (2025)", "cagr": "연 ~12% (2030년까지)", "tickers": []}
+{"ts": "2026-12-17T13:37:01.307953+09:00", "kind": "tech", "term": "ACE Music V1 Flash", "what": "로컬 컴퓨터에서 텍스트로 전체 음악을 생성하고 빠른 속도로 스트리밍할 수 있는 오픈소스 오디오 생성 모델", "market_size": "생성형 AI 음악 시장 약 $5억 (2025)", "cagr": "연 ~35% (2030년까지)", "tickers": []}
+{"ts": "2026-12-17T13:37:01.307953+09:00", "kind": "tech", "term": "Post-quantum JWT", "what": "양자 컴퓨터의 암호 해독 공격을 방어하기 위해 설계된 포스트 퀀텀 알고리즘 기반의 JSON Web Token", "market_size": "글로벌 인증 및 보안 소프트웨어 시장 약 $300억 (2025)", "cagr": "연 ~15% (2030년까지)", "tickers": ["BB"]}
+{"ts": "2026-12-17T13:37:01.307953+09:00", "kind": "tech", "term": "SDR32", "what": "기존 RTL-SDR을 대체하기 위해 설계된 모던 오픈소스 하드웨어/소프트웨어 기반 소프트웨어 정의 라디오(SDR)", "market_size": "글로벌 SDR 시장 약 $15억 (2025)", "cagr": "연 ~8% (2030년까지)", "tickers": ["KTOS"]}
