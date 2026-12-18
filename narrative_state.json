@@ -12210,6 +12210,18 @@
     "0csuperconductingmaterial": {
       "term": "0°C Superconducting Material",
       "first_seen": "2026-12-18"
+    },
+    "hopfalgebrasurfacecodes": {
+      "term": "Hopf-algebra surface codes",
+      "first_seen": "2026-12-19"
+    },
+    "quantumphasespacelithography": {
+      "term": "Quantum phase-space lithography",
+      "first_seen": "2026-12-19"
+    },
+    "softsimonesp32s3": {
+      "term": "SoftSIM on ESP32-S3",
+      "first_seen": "2026-12-19"
     }
   }
 }
