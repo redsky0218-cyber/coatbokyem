@@ -3200,3 +3200,7 @@
 {"ts": "2026-12-17T13:37:01.307953+09:00", "kind": "tech", "term": "ACE Music V1 Flash", "what": "로컬 컴퓨터에서 텍스트로 전체 음악을 생성하고 빠른 속도로 스트리밍할 수 있는 오픈소스 오디오 생성 모델", "market_size": "생성형 AI 음악 시장 약 $5억 (2025)", "cagr": "연 ~35% (2030년까지)", "tickers": []}
 {"ts": "2026-12-17T13:37:01.307953+09:00", "kind": "tech", "term": "Post-quantum JWT", "what": "양자 컴퓨터의 암호 해독 공격을 방어하기 위해 설계된 포스트 퀀텀 알고리즘 기반의 JSON Web Token", "market_size": "글로벌 인증 및 보안 소프트웨어 시장 약 $300억 (2025)", "cagr": "연 ~15% (2030년까지)", "tickers": ["BB"]}
 {"ts": "2026-12-17T13:37:01.307953+09:00", "kind": "tech", "term": "SDR32", "what": "기존 RTL-SDR을 대체하기 위해 설계된 모던 오픈소스 하드웨어/소프트웨어 기반 소프트웨어 정의 라디오(SDR)", "market_size": "글로벌 SDR 시장 약 $15억 (2025)", "cagr": "연 ~8% (2030년까지)", "tickers": ["KTOS"]}
+{"ts": "2026-12-18T12:56:41.780723+09:00", "name": "Post-Quantum Certificate Authority (CA)", "tickers": ["NDAQ", "BB"], "stage": "very_early", "confidence": "low"}
+{"ts": "2026-12-18T12:56:41.780723+09:00", "name": "0°C Room-Temperature Superconductivity Breakthrough", "tickers": ["WOLF"], "stage": "very_early", "confidence": "low"}
+{"ts": "2026-12-18T12:56:41.780723+09:00", "kind": "tech", "term": "Magnolia CA", "what": "유럽에서 운영되는 무료 포스트 퀀텀(양자 내성) 인증기관(CA)", "market_size": " 글로벌 SSL/TLS 인증서 및 PKI 시장 약 $20억", "cagr": "연 ~15% (2030년까지)", "tickers": []}
+{"ts": "2026-12-18T12:56:41.780723+09:00", "kind": "tech", "term": "0°C Superconducting Material", "what": "기록적인 0°C에서 초전도를 달성한 고압 신소재", "market_size": "초전도체 및 관련 장비 시장 약 $10억", "cagr": "연 ~12% (2030년까지)", "tickers": []}

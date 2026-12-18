@@ -5633,6 +5633,21 @@
       "tickers": [
         "BB"
       ]
+    },
+    "postquantumcertificateauthorityca": {
+      "name": "Post-Quantum Certificate Authority (CA)",
+      "first_seen": "2026-12-18",
+      "tickers": [
+        "NDAQ",
+        "BB"
+      ]
+    },
+    "0croomtemperaturesuperconductivitybreakthrough": {
+      "name": "0°C Room-Temperature Superconductivity Breakthrough",
+      "first_seen": "2026-12-18",
+      "tickers": [
+        "WOLF"
+      ]
     }
   },
   "seen_tech": {
@@ -12187,6 +12202,14 @@
     "sdr32": {
       "term": "SDR32",
       "first_seen": "2026-12-17"
+    },
+    "magnoliaca": {
+      "term": "Magnolia CA",
+      "first_seen": "2026-12-18"
+    },
+    "0csuperconductingmaterial": {
+      "term": "0°C Superconducting Material",
+      "first_seen": "2026-12-18"
     }
   }
 }
