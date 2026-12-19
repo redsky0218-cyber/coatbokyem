@@ -5656,6 +5656,20 @@
         "RGTI",
         "PSQL"
       ]
+    },
+    "ssh": {
+      "name": "포스트 퀀텀 인증서 및 SSH 키 표준화",
+      "first_seen": "2026-12-19",
+      "tickers": [
+        "QBTS"
+      ]
+    },
+    "ltelte": {
+      "name": "소프트웨어 정의 LTE (모뎀 없는 LTE 통신)",
+      "first_seen": "2026-12-19",
+      "tickers": [
+        "QCOM"
+      ]
     }
   },
   "seen_tech": {
@@ -12237,6 +12251,18 @@
     },
     "softsim": {
       "term": "SoftSIM",
+      "first_seen": "2026-12-19"
+    },
+    "postquantumsshkeys": {
+      "term": "Post-quantum SSH keys",
+      "first_seen": "2026-12-19"
+    },
+    "softsimlteonwifimcu": {
+      "term": "SoftSIM LTE on Wi-Fi MCU",
+      "first_seen": "2026-12-19"
+    },
+    "verifiedparser": {
+      "term": "Verified Parser",
       "first_seen": "2026-12-19"
     }
   }

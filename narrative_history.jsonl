@@ -3211,3 +3211,9 @@
 {"ts": "2026-12-19T12:53:04.977880+09:00", "name": "Post-Quantum Certificate Authority", "tickers": ["RGTI", "PSQL"], "stage": "very_early", "confidence": "medium"}
 {"ts": "2026-12-19T12:53:04.977880+09:00", "kind": "tech", "term": "NoModem", "what": "Wi-Fi 라디오를 소프트웨어 정의 LTE 전화로 변환하여 별도의 모뎀 칩이나 SIM 카드 없이 통신하는 기술", "market_size": "IoT 통신 모듈 시장 약 $40억 (2025)", "cagr": "연 ~15% (2030년까지)", "tickers": []}
 {"ts": "2026-12-19T12:53:04.977880+09:00", "kind": "tech", "term": "SoftSIM", "what": "물리적 SIM 카드나 하드웨어 보안 요소 없이 소프트웨어로 구현된 가상 가입자 식별 모듈", "market_size": "eSIM/SoftSIM 시장 약 $15억 (2025)", "cagr": "연 ~20% (2030년까지)", "tickers": []}
+{"ts": "2026-12-19T23:02:35.735973+09:00", "name": "포스트 퀀텀 인증서 및 SSH 키 표준화", "tickers": ["QBTS"], "stage": "emerging", "confidence": "medium"}
+{"ts": "2026-12-19T23:02:35.735973+09:00", "name": "소프트웨어 정의 LTE (모뎀 없는 LTE 통신)", "tickers": ["QCOM"], "stage": "very_early", "confidence": "low"}
+{"ts": "2026-12-19T23:02:35.735973+09:00", "kind": "tech", "term": "Post-quantum SSH keys", "what": "양자 컴퓨터의 공격을 방어할 수 있는 내성 알고리즘이 적용된 SSH 접속 키 표준.", "market_size": "사이버 보안 시장 약 $2,000억 (2025)", "cagr": "연 ~12% (2030년까지)", "tickers": ["QBTS"]}
+{"ts": "2026-12-19T23:02:35.735973+09:00", "kind": "tech", "term": "SoftSIM LTE on Wi-Fi MCU", "what": "전용 모뎀이나 물리 SIM 카드 없이 저가형 Wi-Fi 마이크로컨트롤러(MCU)의 라디오를 소프트웨어로 제어해 LTE 통신을 수행하는 기술.", "market_size": "셀룰러 IoT 모듈 시장 약 $60억 (2025)", "cagr": "연 ~15% (2030년까지)", "tickers": ["QCOM"]}
+{"ts": "2026-12-19T23:02:35.735973+09:00", "kind": "tech", "term": "Verified Parser", "what": "수학적으로 검증되어 버그나 취약점이 없도록 설계된 파서(데이터 구문 분석기).", "market_size": "소프트웨어 테스팅 및 보안 시장 약 $300억 (2025)", "cagr": "연 ~14% (2030년까지)", "tickers": []}
+{"ts": "2026-12-19T23:02:35.735973+09:00", "kind": "tech", "term": "Hopf-algebra surface codes", "what": "양자 에러 정정을 위한 2차원 표면 코드(surface code)와 홉프 대수 구조를 결합한 양자 토폴로지 연산 모델.", "market_size": "양자 컴퓨팅 시장 약 $20억 (2025)", "cagr": "연 ~35% (2030년까지)", "tickers": ["QBTS"]}
