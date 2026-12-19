@@ -5670,6 +5670,13 @@
       "tickers": [
         "QCOM"
       ]
+    },
+    "postquantumsshandcertificateauthorityadoption": {
+      "name": "Post-Quantum SSH and Certificate Authority Adoption",
+      "first_seen": "2026-12-20",
+      "tickers": [
+        "GTLB"
+      ]
     }
   },
   "seen_tech": {
@@ -12264,6 +12271,14 @@
     "verifiedparser": {
       "term": "Verified Parser",
       "first_seen": "2026-12-19"
+    },
+    "nomodemesp32s3softwaredefinedlte": {
+      "term": "NoModem (ESP32-S3 Software-Defined LTE)",
+      "first_seen": "2026-12-20"
+    },
+    "codegraphsonspanner": {
+      "term": "Code Graphs on Spanner",
+      "first_seen": "2026-12-20"
     }
   }
 }
