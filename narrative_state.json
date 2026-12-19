@@ -5648,6 +5648,14 @@
       "tickers": [
         "WOLF"
       ]
+    },
+    "postquantumcertificateauthority": {
+      "name": "Post-Quantum Certificate Authority",
+      "first_seen": "2026-12-19",
+      "tickers": [
+        "RGTI",
+        "PSQL"
+      ]
     }
   },
   "seen_tech": {
@@ -12221,6 +12229,14 @@
     },
     "softsimonesp32s3": {
       "term": "SoftSIM on ESP32-S3",
+      "first_seen": "2026-12-19"
+    },
+    "nomodem": {
+      "term": "NoModem",
+      "first_seen": "2026-12-19"
+    },
+    "softsim": {
+      "term": "SoftSIM",
       "first_seen": "2026-12-19"
     }
   }
