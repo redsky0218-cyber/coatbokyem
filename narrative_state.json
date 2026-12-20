@@ -5685,6 +5685,14 @@
         "WOLF",
         "CSCO"
       ]
+    },
+    "esp32s3nomodemespdect": {
+      "name": "ESP32-S3 기반 소프트웨어 정의 통신 (NoModem / ESP-DECT)",
+      "first_seen": "2026-12-20",
+      "tickers": [
+        "SWKS",
+        "QRVO"
+      ]
     }
   },
   "seen_tech": {
@@ -12294,6 +12302,14 @@
     },
     "verifiedparsers": {
       "term": "Verified Parsers",
+      "first_seen": "2026-12-20"
+    },
+    "espdect": {
+      "term": "ESP-DECT",
+      "first_seen": "2026-12-20"
+    },
+    "contentmapperapi": {
+      "term": "Content Mapper API",
       "first_seen": "2026-12-20"
     }
   }
