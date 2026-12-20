@@ -5693,6 +5693,13 @@
         "SWKS",
         "QRVO"
       ]
+    },
+    "amdvenicesocdatacanalarchitecture": {
+      "name": "AMD Venice SoC & Data Canal Architecture",
+      "first_seen": "2026-12-21",
+      "tickers": [
+        "AMD"
+      ]
     }
   },
   "seen_tech": {
@@ -12311,6 +12318,10 @@
     "contentmapperapi": {
       "term": "Content Mapper API",
       "first_seen": "2026-12-20"
+    },
+    "venicesoc": {
+      "term": "Venice SoC",
+      "first_seen": "2026-12-21"
     }
   }
 }
