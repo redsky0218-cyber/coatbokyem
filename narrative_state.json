@@ -5677,6 +5677,14 @@
       "tickers": [
         "GTLB"
       ]
+    },
+    "softsimmodemlesslte": {
+      "name": "SoftSIM / Modem-less LTE",
+      "first_seen": "2026-12-20",
+      "tickers": [
+        "WOLF",
+        "CSCO"
+      ]
     }
   },
   "seen_tech": {
@@ -12278,6 +12286,14 @@
     },
     "codegraphsonspanner": {
       "term": "Code Graphs on Spanner",
+      "first_seen": "2026-12-20"
+    },
+    "softsimlteonesp32": {
+      "term": "SoftSIM LTE on ESP32",
+      "first_seen": "2026-12-20"
+    },
+    "verifiedparsers": {
+      "term": "Verified Parsers",
       "first_seen": "2026-12-20"
     }
   }
