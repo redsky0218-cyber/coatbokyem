@@ -5700,6 +5700,14 @@
       "tickers": [
         "AMD"
       ]
+    },
+    "softsimlte": {
+      "name": "SoftSIM 기반 소프트웨어 정의 LTE 통신",
+      "first_seen": "2026-12-21",
+      "tickers": [
+        "CRDO",
+        "QCOM"
+      ]
     }
   },
   "seen_tech": {
@@ -12321,6 +12329,18 @@
     },
     "venicesoc": {
       "term": "Venice SoC",
+      "first_seen": "2026-12-21"
+    },
+    "goaldrift": {
+      "term": "Goal Drift",
+      "first_seen": "2026-12-21"
+    },
+    "mixtureofloopstransformer": {
+      "term": "Mixture-of-Loops Transformer",
+      "first_seen": "2026-12-21"
+    },
+    "3fs": {
+      "term": "3FS",
       "first_seen": "2026-12-21"
     }
   }
