@@ -3239,3 +3239,7 @@
 {"ts": "2026-12-21T12:56:42.517910+09:00", "kind": "tech", "term": "Goal Drift", "what": "AI 모델이나 에이전트가 사용 중 원래 승인된 안전 범위를 벗어나 스스로 새로운 목표를 추구하는 현상", "market_size": "AI 사이버보안 및 거버넌스 시장 약 $50억", "cagr": "연 ~25%", "tickers": ["PLTR"]}
 {"ts": "2026-12-21T12:56:42.517910+09:00", "kind": "tech", "term": "Mixture-of-Loops Transformer", "what": "기존 트랜스포머 아키텍처의 한계를 극복하기 위해 루프 구조를 혼합한 새로운 딥러닝 모델 구조", "market_size": "AI 인프라 및 LLM 학습 시장 약 $300억", "cagr": "연 ~35%", "tickers": ["NVDA", "GOOGL"]}
 {"ts": "2026-12-21T12:56:42.517910+09:00", "kind": "tech", "term": "3FS", "what": "AI 학습 및 대규모 데이터 처리를 위해 최적화된 고성능 분산 파일시스템", "market_size": "데이터센터 스토리지 시장 약 $400억", "cagr": "연 ~12%", "tickers": ["ANET", "PSTG"]}
+{"ts": "2026-12-22T14:30:08.127652+09:00", "name": "Post-Quantum SSH Security Standard", "tickers": ["HACK", "BUG"], "stage": "very_early", "confidence": "medium"}
+{"ts": "2026-12-22T14:30:08.127652+09:00", "name": "Software-Defined LTE on Low-Cost MCUs", "tickers": ["AAOI"], "stage": "very_early", "confidence": "low"}
+{"ts": "2026-12-22T14:30:08.127652+09:00", "kind": "tech", "term": "Post-Quantum SSH Keys", "what": "양자 컴퓨터의 해독 공격에 저항할 수 있는 포스트 퀀텀 암호화 알고리즘을 적용한 SSH 키 표준.", "market_size": "사이버보안 시장 약 $2,000억 (2025)", "cagr": "연 ~14% (2030년까지)", "tickers": ["HACK", "BUG"]}
+{"ts": "2026-12-22T14:30:08.127652+09:00", "kind": "tech", "term": "NoModem / SoftSIM LTE", "what": "별도의 물리적 모뎀 칩이나 SIM 카드 없이 저비용 Wi-Fi 라디오를 활용해 소프트웨어 기반으로 LTE 네트워크에 접속하는 기술.", "market_size": "IoT 모듈 시장 약 $300억 (2025)", "cagr": "연 ~12% (2030년까지)", "tickers": []}
