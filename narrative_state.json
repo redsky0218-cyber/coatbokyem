@@ -5723,6 +5723,20 @@
       "tickers": [
         "AAOI"
       ]
+    },
+    "softsimltenomodem": {
+      "name": "SoftSIM 기반 소프트웨어 정의 LTE (NoModem)",
+      "first_seen": "2026-12-23",
+      "tickers": [
+        "ESP"
+      ]
+    },
+    "wintersolstice": {
+      "name": "양자 내성 블록체인 서명 (Winter Solstice)",
+      "first_seen": "2026-12-23",
+      "tickers": [
+        "RGTI"
+      ]
     }
   },
   "seen_tech": {
@@ -12361,6 +12375,26 @@
     "nomodemsoftsimlte": {
       "term": "NoModem / SoftSIM LTE",
       "first_seen": "2026-12-22"
+    },
+    "winternitzonetimesignature": {
+      "term": "Winternitz One-Time Signature",
+      "first_seen": "2026-12-23"
+    },
+    "timebininterferometers": {
+      "term": "Time-Bin Interferometers",
+      "first_seen": "2026-12-23"
+    },
+    "cognitiveagenticdigitaltwincadt": {
+      "term": "Cognitive Agentic Digital Twin (caDT)",
+      "first_seen": "2026-12-23"
+    },
+    "brightsucedvacuumbsv": {
+      "term": "Bright Suced Vacuum (BSV)",
+      "first_seen": "2026-12-23"
+    },
+    "whisperinggallerymoderesonatorswgmrs": {
+      "term": "Whispering Gallery Mode Resonators (WGMRs)",
+      "first_seen": "2026-12-23"
     }
   }
 }
