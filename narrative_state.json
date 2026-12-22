@@ -5737,6 +5737,14 @@
       "tickers": [
         "RGTI"
       ]
+    },
+    "nomodemsoftsimlteonesp32": {
+      "name": "NoModem / SoftSIM LTE on ESP32",
+      "first_seen": "2026-12-23",
+      "tickers": [
+        "ESP",
+        "SWKS"
+      ]
     }
   },
   "seen_tech": {
@@ -12394,6 +12402,14 @@
     },
     "whisperinggallerymoderesonatorswgmrs": {
       "term": "Whispering Gallery Mode Resonators (WGMRs)",
+      "first_seen": "2026-12-23"
+    },
+    "verifiedzdr": {
+      "term": "Verified ZDR",
+      "first_seen": "2026-12-23"
+    },
+    "qldpccodes": {
+      "term": "qLDPC codes",
       "first_seen": "2026-12-23"
     }
   }
