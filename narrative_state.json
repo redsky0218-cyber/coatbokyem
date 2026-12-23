@@ -12411,6 +12411,10 @@
     "qldpccodes": {
       "term": "qLDPC codes",
       "first_seen": "2026-12-23"
+    },
+    "violetos": {
+      "term": "VioletOS",
+      "first_seen": "2026-12-23"
     }
   }
 }
