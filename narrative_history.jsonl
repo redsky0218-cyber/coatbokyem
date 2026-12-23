@@ -3258,3 +3258,6 @@
 {"ts": "2026-12-23T13:46:38.914098+09:00", "kind": "tech", "term": "NoModem", "what": "모뎀 칩이나 물리 유심 없이 와이파이 라디오를 소프트웨어 정의 LTE 폰으로 동작시키는 기술", "market_size": "IoT 통신 모듈 시장 약 $150억 (2025)", "cagr": "연 ~15% (2030년까지)", "tickers": []}
 {"ts": "2026-12-23T13:46:38.914098+09:00", "kind": "tech", "term": "VioletOS", "what": "seL4 마이크로커널을 기반으로 구축된 고안전성 스마트폰 운영체제", "market_size": "모바일 OS 시장 약 $2000억 (2025)", "cagr": "연 ~8% (2030년까지)", "tickers": []}
 {"ts": "2026-12-23T13:46:38.914098+09:00", "kind": "tech", "term": "Verified ZDR", "what": "오픈라우터 등에서 도입하기 시작한 AI 데이터 제로 보존 및 검증 프로토콜", "market_size": "기업용 AI 보안 및 프라이버시 시장 약 $50억 (2025)", "cagr": "연 ~25% (2030년까지)", "tickers": []}
+{"ts": "2026-12-24T06:16:37.570854+09:00", "name": "MITNC-1.0 (MIT + No Claude License)", "tickers": ["GOOGL", "MSFT"], "stage": "emerging", "confidence": "medium"}
+{"ts": "2026-12-24T06:16:37.570854+09:00", "kind": "tech", "term": "MITNC-1.0", "what": "Anthropic사를 제외한 모든 주체에게 MIT 라이선스와 동일한 권한을 부여하는 신종 오픈소스 라이선스 표준", "market_size": "미상", "cagr": "미상", "tickers": []}
+{"ts": "2026-12-24T06:16:37.570854+09:00", "kind": "tech", "term": "ChipCell", "what": "단일 마이크로컨트롤러(예: ESP32 파생 칩) 위에서 구동되는 싱글칩 LTE 기지국 구현 기술", "market_size": "글로벌 사물인터넷(IoT) 통신 모듈 시장 약 $200억 (2025)", "cagr": "연 ~15% (2030년까지)", "tickers": []}

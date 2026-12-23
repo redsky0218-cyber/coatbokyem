@@ -5745,6 +5745,14 @@
         "ESP",
         "SWKS"
       ]
+    },
+    "mitnc10mitnoclaudelicense": {
+      "name": "MITNC-1.0 (MIT + No Claude License)",
+      "first_seen": "2026-12-24",
+      "tickers": [
+        "GOOGL",
+        "MSFT"
+      ]
     }
   },
   "seen_tech": {
@@ -12415,6 +12423,14 @@
     "violetos": {
       "term": "VioletOS",
       "first_seen": "2026-12-23"
+    },
+    "mitnc10": {
+      "term": "MITNC-1.0",
+      "first_seen": "2026-12-24"
+    },
+    "chipcell": {
+      "term": "ChipCell",
+      "first_seen": "2026-12-24"
     }
   }
 }
