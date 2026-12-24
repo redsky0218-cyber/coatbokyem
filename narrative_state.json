@@ -5753,6 +5753,29 @@
         "GOOGL",
         "MSFT"
       ]
+    },
+    "chipletgpullmservingoptimization": {
+      "name": "Chiplet GPU LLM Serving Optimization",
+      "first_seen": "2026-12-25",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "GFS"
+      ]
+    },
+    "edgeaiagentinfrastructureviaapplesiliconleasing": {
+      "name": "Edge AI Agent Infrastructure via Apple Silicon Leasing",
+      "first_seen": "2026-12-25",
+      "tickers": [
+        "AAPL"
+      ]
+    },
+    "hybridpulsecompressiongratingsforultrafastlasers": {
+      "name": "Hybrid Pulse Compression Gratings for Ultrafast Lasers",
+      "first_seen": "2026-12-25",
+      "tickers": [
+        "COHR"
+      ]
     }
   },
   "seen_tech": {
@@ -12435,6 +12458,18 @@
     "aiagentsandboxfirecrackervsgvisor": {
       "term": "AI Agent Sandbox (Firecracker vs. GVisor)",
       "first_seen": "2026-12-24"
+    },
+    "foqcslcu": {
+      "term": "FOQCS-LCU",
+      "first_seen": "2026-12-25"
+    },
+    "pcdm": {
+      "term": "PCDm",
+      "first_seen": "2026-12-25"
+    },
+    "hbnphc": {
+      "term": "hBN-PhC",
+      "first_seen": "2026-12-25"
     }
   }
 }
