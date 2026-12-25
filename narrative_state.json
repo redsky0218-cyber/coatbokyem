@@ -12470,6 +12470,10 @@
     "hbnphc": {
       "term": "hBN-PhC",
       "first_seen": "2026-12-25"
+    },
+    "timeleap": {
+      "term": "TimeLeap",
+      "first_seen": "2026-12-26"
     }
   }
 }
