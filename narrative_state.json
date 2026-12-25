@@ -5776,6 +5776,13 @@
       "tickers": [
         "COHR"
       ]
+    },
+    "chipcellltebasestation": {
+      "name": "ChipCell LTE Base Station",
+      "first_seen": "2026-12-26",
+      "tickers": [
+        "AAOI"
+      ]
     }
   },
   "seen_tech": {
@@ -12473,6 +12480,14 @@
     },
     "timeleap": {
       "term": "TimeLeap",
+      "first_seen": "2026-12-26"
+    },
+    "ancillaassistedfrequencymeasurement": {
+      "term": "Ancilla-Assisted Frequency Measurement",
+      "first_seen": "2026-12-26"
+    },
+    "learnedquantumcompiler": {
+      "term": "Learned Quantum Compiler",
       "first_seen": "2026-12-26"
     }
   }
