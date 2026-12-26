@@ -5783,6 +5783,23 @@
       "tickers": [
         "AAOI"
       ]
+    },
+    "nativenvmedriverinwindows11": {
+      "name": "Native NVMe Driver in Windows 11",
+      "first_seen": "2026-12-26",
+      "tickers": [
+        "MSFT",
+        "WDC",
+        "STX"
+      ]
+    },
+    "singlechipltebasestationchipcell": {
+      "name": "Single-Chip LTE Base Station (ChipCell)",
+      "first_seen": "2026-12-26",
+      "tickers": [
+        "AVGO",
+        "QCOM"
+      ]
     }
   },
   "seen_tech": {
@@ -12488,6 +12505,10 @@
     },
     "learnedquantumcompiler": {
       "term": "Learned Quantum Compiler",
+      "first_seen": "2026-12-26"
+    },
+    "piratecontextprotocolpcp": {
+      "term": "Pirate Context Protocol (PCP)",
       "first_seen": "2026-12-26"
     }
   }
