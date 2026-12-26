@@ -5800,6 +5800,22 @@
         "AVGO",
         "QCOM"
       ]
+    },
+    "thinnbpwiresinadvancedsemiconductors": {
+      "name": "Thin NbP Wires in Advanced Semiconductors",
+      "first_seen": "2026-12-26",
+      "tickers": [
+        "INTC",
+        "AMD"
+      ]
+    },
+    "nativenvmedriversinwindows11": {
+      "name": "Native NVMe Drivers in Windows 11",
+      "first_seen": "2026-12-26",
+      "tickers": [
+        "MU",
+        "WDC"
+      ]
     }
   },
   "seen_tech": {
@@ -12509,6 +12525,18 @@
     },
     "piratecontextprotocolpcp": {
       "term": "Pirate Context Protocol (PCP)",
+      "first_seen": "2026-12-26"
+    },
+    "thinnbpwires": {
+      "term": "Thin NbP wires",
+      "first_seen": "2026-12-26"
+    },
+    "compactsbom": {
+      "term": "Compact SBoM",
+      "first_seen": "2026-12-26"
+    },
+    "timeleapstreamingbpdecoder": {
+      "term": "TimeLeap (Streaming BP Decoder)",
       "first_seen": "2026-12-26"
     }
   }
