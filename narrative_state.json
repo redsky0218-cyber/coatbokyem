@@ -5843,6 +5843,21 @@
         "CRSP",
         "RGNX"
       ]
+    },
+    "gpuacceleratedjsonparsingjsonhuang": {
+      "name": "GPU-accelerated JSON parsing (JSON Huang)",
+      "first_seen": "2026-12-28",
+      "tickers": [
+        "NVDA",
+        "INTC"
+      ]
+    },
+    "sha512collisionattacks": {
+      "name": "SHA-512 Collision Attacks",
+      "first_seen": "2026-12-28",
+      "tickers": [
+        "BUG"
+      ]
     }
   },
   "seen_tech": {
@@ -12573,6 +12588,22 @@
     "agentost3os": {
       "term": "Agent OS (t3os)",
       "first_seen": "2026-12-27"
+    },
+    "jsonhuang": {
+      "term": "JSON Huang",
+      "first_seen": "2026-12-28"
+    },
+    "sha512collisionattacks": {
+      "term": "SHA-512 Collision Attacks",
+      "first_seen": "2026-12-28"
+    },
+    "worldflow": {
+      "term": "WorldFlow",
+      "first_seen": "2026-12-28"
+    },
+    "dav1d160concorde": {
+      "term": "Dav1d 1.6.0 Concorde",
+      "first_seen": "2026-12-28"
     }
   }
 }

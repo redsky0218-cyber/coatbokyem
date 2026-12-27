@@ -3298,3 +3298,9 @@
 {"ts": "2026-12-28T00:15:50.809920+09:00", "name": "CRISPR and Gene Editing Therapeutics Momentum", "tickers": ["NTLA", "CRSP", "RGNX"], "stage": "emerging", "confidence": "medium"}
 {"ts": "2026-12-28T00:15:50.809920+09:00", "kind": "tech", "term": "qLDPC codes", "what": "오류 정정 효율을 극대화하기 위한 양자 저밀도 패리티 검사(quantum low-density parity-check) 코드", "market_size": "양자 컴퓨팅 시장 약 $13억 (2025)", "cagr": "연 ~35% (2030년까지)", "tickers": []}
 {"ts": "2026-12-28T00:15:50.809920+09:00", "kind": "tech", "term": "Learned Quantum Compiler", "what": "기계학습을 활용해 양자 하드웨어의 코헤어런트 오류(coherent error)를 실시간으로 탐지하고 보정하는 컴파일러", "market_size": "양자 소프트웨어 시장 약 $5억 (2025)", "cagr": "연 ~40% (2030년까지)", "tickers": []}
+{"ts": "2026-12-28T05:34:13.352682+09:00", "name": "GPU-accelerated JSON parsing (JSON Huang)", "tickers": ["NVDA", "INTC"], "stage": "very_early", "confidence": "low"}
+{"ts": "2026-12-28T05:34:13.352682+09:00", "name": "SHA-512 Collision Attacks", "tickers": ["BUG"], "stage": "emerging", "confidence": "medium"}
+{"ts": "2026-12-28T05:34:13.352682+09:00", "kind": "tech", "term": "JSON Huang", "what": "GPU를 활용한 고속 JSON 파싱 알고리즘", "market_size": "데이터베이스 및 데이터 처리 소프트웨어 시장 약 $700억 (2025)", "cagr": "연 ~12% (2030년까지)", "tickers": ["NVDA"]}
+{"ts": "2026-12-28T05:34:13.352682+09:00", "kind": "tech", "term": "SHA-512 Collision Attacks", "what": "SHA-512 해시 알고리즘의 신규 충돌 취약점 공격 기법", "market_size": "사이버보안 시장 약 $2,000억 (2025)", "cagr": "연 ~14% (2030년까지)", "tickers": []}
+{"ts": "2026-12-28T05:34:13.352682+09:00", "kind": "tech", "term": "WorldFlow", "what": "표현 공간(Representation Space)에서의 대규모 텍스트-투-비디오 생성 모델", "market_size": "AI 생성 미디어 시장 약 $100억 (2025)", "cagr": "연 ~35% (2030년까지)", "tickers": ["NVDA", "MSFT"]}
+{"ts": "2026-12-28T05:34:13.352682+09:00", "kind": "tech", "term": "Dav1d 1.6.0 Concorde", "what": "오픈소스 AV1 디코더의 최신 고성능 버전", "market_size": "디지털 미디어 스트리밍 인프라 시장 약 $900억 (2025)", "cagr": "연 ~18% (2030년까지)", "tickers": []}
