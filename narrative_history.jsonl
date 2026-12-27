@@ -3291,3 +3291,7 @@
 {"ts": "2026-12-26T23:53:50.475946+09:00", "kind": "tech", "term": "Learned Quantum Compiler", "what": "머신러닝과 그래프 신경망을 활용해 양자 회로의 코HERENT 오차를 자동으로 보정하는 컴파일러", "market_size": "양자 컴퓨팅 시장 약 $20억 (2025)", "cagr": "연 ~35% (2030년까지)", "tickers": []}
 {"ts": "2026-12-26T23:53:50.475946+09:00", "kind": "tech", "term": "TimeLeap (Streaming BP Decoder)", "what": "중성 원자 양자 컴퓨터 등에서 원자 손실(Atom loss) 오류를 실시간으로 스트리밍 방식 처리하는 디코더", "market_size": "양자 오류 정정 시장 약 $15억 (2025)", "cagr": "연 ~40% (2030년까지)", "tickers": []}
 {"ts": "2026-12-26T23:53:50.475946+09:00", "kind": "tech", "term": "ChipCell", "what": "단일 마이크로컨트롤러(ESP32 등) 위에서 동작하는 싱글칩 LTE 기지국 구현 기술", "market_size": "통신 장비 및 사물인터넷 시장 약 $500억 (2025)", "cagr": "연 ~10% (2030년까지)", "tickers": []}
+{"ts": "2026-12-27T13:12:28.390402+09:00", "name": "Windows Native NVMe Driver Optimization", "tickers": ["WDC", "MU", "PSTG"], "stage": "emerging", "confidence": "medium"}
+{"ts": "2026-12-27T13:12:28.390402+09:00", "name": "All-Solid-State EV Batteries Commercialization Timeline", "tickers": ["QS", "UUUU", "MP"], "stage": "very_early", "confidence": "medium"}
+{"ts": "2026-12-27T13:12:28.390402+09:00", "kind": "tech", "term": "Native NVMe Driver", "what": "운영체제 레벨에서 기본 지원되는 고속 NVMe 스토리지 드라이버", "market_size": "낸드 플래시 및 SSD 글로벌 시장 약 $700억", "cagr": "연 ~15% (2030년까지)", "tickers": ["WDC", "MU"]}
+{"ts": "2026-12-27T13:12:28.390402+09:00", "kind": "tech", "term": "Agent OS (t3os)", "what": "AI 에이전트의 실행과 관리를 위해 특별히 설계된 초 초기 단계의 운영체제", "market_size": "AI 소프트웨어 및 인프라 시장 약 $1,000억", "cagr": "연 ~35% (2030년까지)", "tickers": []}

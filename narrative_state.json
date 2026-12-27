@@ -5816,6 +5816,24 @@
         "MU",
         "WDC"
       ]
+    },
+    "windowsnativenvmedriveroptimization": {
+      "name": "Windows Native NVMe Driver Optimization",
+      "first_seen": "2026-12-27",
+      "tickers": [
+        "WDC",
+        "MU",
+        "PSTG"
+      ]
+    },
+    "allsolidstateevbatteriescommercializationtimeline": {
+      "name": "All-Solid-State EV Batteries Commercialization Timeline",
+      "first_seen": "2026-12-27",
+      "tickers": [
+        "QS",
+        "UUUU",
+        "MP"
+      ]
     }
   },
   "seen_tech": {
@@ -12538,6 +12556,14 @@
     "timeleapstreamingbpdecoder": {
       "term": "TimeLeap (Streaming BP Decoder)",
       "first_seen": "2026-12-26"
+    },
+    "nativenvmedriver": {
+      "term": "Native NVMe Driver",
+      "first_seen": "2026-12-27"
+    },
+    "agentost3os": {
+      "term": "Agent OS (t3os)",
+      "first_seen": "2026-12-27"
     }
   }
 }
