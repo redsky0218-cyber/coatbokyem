@@ -3295,3 +3295,6 @@
 {"ts": "2026-12-27T13:12:28.390402+09:00", "name": "All-Solid-State EV Batteries Commercialization Timeline", "tickers": ["QS", "UUUU", "MP"], "stage": "very_early", "confidence": "medium"}
 {"ts": "2026-12-27T13:12:28.390402+09:00", "kind": "tech", "term": "Native NVMe Driver", "what": "운영체제 레벨에서 기본 지원되는 고속 NVMe 스토리지 드라이버", "market_size": "낸드 플래시 및 SSD 글로벌 시장 약 $700억", "cagr": "연 ~15% (2030년까지)", "tickers": ["WDC", "MU"]}
 {"ts": "2026-12-27T13:12:28.390402+09:00", "kind": "tech", "term": "Agent OS (t3os)", "what": "AI 에이전트의 실행과 관리를 위해 특별히 설계된 초 초기 단계의 운영체제", "market_size": "AI 소프트웨어 및 인프라 시장 약 $1,000억", "cagr": "연 ~35% (2030년까지)", "tickers": []}
+{"ts": "2026-12-28T00:15:50.809920+09:00", "name": "CRISPR and Gene Editing Therapeutics Momentum", "tickers": ["NTLA", "CRSP", "RGNX"], "stage": "emerging", "confidence": "medium"}
+{"ts": "2026-12-28T00:15:50.809920+09:00", "kind": "tech", "term": "qLDPC codes", "what": "오류 정정 효율을 극대화하기 위한 양자 저밀도 패리티 검사(quantum low-density parity-check) 코드", "market_size": "양자 컴퓨팅 시장 약 $13억 (2025)", "cagr": "연 ~35% (2030년까지)", "tickers": []}
+{"ts": "2026-12-28T00:15:50.809920+09:00", "kind": "tech", "term": "Learned Quantum Compiler", "what": "기계학습을 활용해 양자 하드웨어의 코헤어런트 오류(coherent error)를 실시간으로 탐지하고 보정하는 컴파일러", "market_size": "양자 소프트웨어 시장 약 $5억 (2025)", "cagr": "연 ~40% (2030년까지)", "tickers": []}
