@@ -5873,6 +5873,22 @@
         "PLTR",
         "BUG"
       ]
+    },
+    "gpubasedjsonparsing": {
+      "name": "GPU-based JSON Parsing",
+      "first_seen": "2026-12-29",
+      "tickers": [
+        "NVDA",
+        "AMD"
+      ]
+    },
+    "usarareearthsupplychain": {
+      "name": "USA Rare Earth Supply Chain",
+      "first_seen": "2026-12-29",
+      "tickers": [
+        "USAR",
+        "MP"
+      ]
     }
   },
   "seen_tech": {
@@ -12627,6 +12643,10 @@
     "pocketnt": {
       "term": "PocketNT",
       "first_seen": "2026-12-28"
+    },
+    "fastmcp": {
+      "term": "FastMCP",
+      "first_seen": "2026-12-29"
     }
   }
 }

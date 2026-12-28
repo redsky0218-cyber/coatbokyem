@@ -3309,3 +3309,8 @@
 {"ts": "2026-12-28T13:38:46.804404+09:00", "kind": "tech", "term": "JSON Huang", "what": "GPU를 활용해 JSON 데이터를 고속으로 파싱하는 알고리즘 표준 및 기법", "market_size": "GPU 데이터 처리 및 데이터센터 가속기 시장 약 $500억 (2025)", "cagr": "연 ~25% (2030년까지)", "tickers": ["NVDA"]}
 {"ts": "2026-12-28T13:38:46.804404+09:00", "kind": "tech", "term": "Dither Programming Language", "what": "특화된 개발 패러다임을 지닌 신흥 프로그래밍 언어", "market_size": "미상", "cagr": "미상", "tickers": []}
 {"ts": "2026-12-28T13:38:46.804404+09:00", "kind": "tech", "term": "PocketNT", "what": "가상머신이나 JIT 변환 없이 안드로이드에서 ARM64 기반 Windows 프로그램을 네이티브 구동하는 유저 모드 NT 커널", "market_size": "모바일 컴퓨팅 및 ARM 에뮬레이션 시장 약 $100억 (2025)", "cagr": "연 ~15% (2030년까지)", "tickers": ["ARM", "MSFT"]}
+{"ts": "2026-12-29T03:42:11.542751+09:00", "name": "GPU-based JSON Parsing", "tickers": ["NVDA", "AMD"], "stage": "very_early", "confidence": "low"}
+{"ts": "2026-12-29T03:42:11.542751+09:00", "name": "USA Rare Earth Supply Chain", "tickers": ["USAR", "MP"], "stage": "emerging", "confidence": "medium"}
+{"ts": "2026-12-29T03:42:11.542751+09:00", "kind": "tech", "term": "JSON Huang", "what": "GPU를 활용해 JSON 데이터를 고속으로 파싱하는 알고리즘 표준 및 기법", "market_size": "데이터 처리 소프트웨어 시장 약 $300억 (2025)", "cagr": "연 ~15% (2030년까지)", "tickers": ["NVDA"]}
+{"ts": "2026-12-29T03:42:11.542751+09:00", "kind": "tech", "term": "PocketNT", "what": "가상 머신 없이 안드로이드 환경에서 윈도우 프로그램을 네이티브 및 트랜슬레이터로 구동하는 유저 모드 NT 커널", "market_size": "모바일 가상화 및 에뮬레이션 시장 약 $50억 (2025)", "cagr": "연 ~20% (2030년까지)", "tickers": ["ARM"]}
+{"ts": "2026-12-29T03:42:11.542751+09:00", "kind": "tech", "term": "FastMCP", "what": "FastAPI 프레임워크 기반에서 Model Context Protocol(MCP)을 쉽게 구현하도록 돕는 도구 및 표준", "market_size": "AI 인프라 및 LLM 응용 시장 약 $150억 (2025)", "cagr": "연 ~40% (2030년까지)", "tickers": []}
