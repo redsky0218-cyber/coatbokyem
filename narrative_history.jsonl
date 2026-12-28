@@ -3304,3 +3304,8 @@
 {"ts": "2026-12-28T05:34:13.352682+09:00", "kind": "tech", "term": "SHA-512 Collision Attacks", "what": "SHA-512 해시 알고리즘의 신규 충돌 취약점 공격 기법", "market_size": "사이버보안 시장 약 $2,000억 (2025)", "cagr": "연 ~14% (2030년까지)", "tickers": []}
 {"ts": "2026-12-28T05:34:13.352682+09:00", "kind": "tech", "term": "WorldFlow", "what": "표현 공간(Representation Space)에서의 대규모 텍스트-투-비디오 생성 모델", "market_size": "AI 생성 미디어 시장 약 $100억 (2025)", "cagr": "연 ~35% (2030년까지)", "tickers": ["NVDA", "MSFT"]}
 {"ts": "2026-12-28T05:34:13.352682+09:00", "kind": "tech", "term": "Dav1d 1.6.0 Concorde", "what": "오픈소스 AV1 디코더의 최신 고성능 버전", "market_size": "디지털 미디어 스트리밍 인프라 시장 약 $900억 (2025)", "cagr": "연 ~18% (2030년까지)", "tickers": []}
+{"ts": "2026-12-28T13:38:46.804404+09:00", "name": "GPU-based JSON Parsing Acceleration", "tickers": ["NVDA"], "stage": "very_early", "confidence": "medium"}
+{"ts": "2026-12-28T13:38:46.804404+09:00", "name": "AI Debt & Risk Insurance Costs Surge", "tickers": ["PLTR", "BUG"], "stage": "emerging", "confidence": "medium"}
+{"ts": "2026-12-28T13:38:46.804404+09:00", "kind": "tech", "term": "JSON Huang", "what": "GPU를 활용해 JSON 데이터를 고속으로 파싱하는 알고리즘 표준 및 기법", "market_size": "GPU 데이터 처리 및 데이터센터 가속기 시장 약 $500억 (2025)", "cagr": "연 ~25% (2030년까지)", "tickers": ["NVDA"]}
+{"ts": "2026-12-28T13:38:46.804404+09:00", "kind": "tech", "term": "Dither Programming Language", "what": "특화된 개발 패러다임을 지닌 신흥 프로그래밍 언어", "market_size": "미상", "cagr": "미상", "tickers": []}
+{"ts": "2026-12-28T13:38:46.804404+09:00", "kind": "tech", "term": "PocketNT", "what": "가상머신이나 JIT 변환 없이 안드로이드에서 ARM64 기반 Windows 프로그램을 네이티브 구동하는 유저 모드 NT 커널", "market_size": "모바일 컴퓨팅 및 ARM 에뮬레이션 시장 약 $100억 (2025)", "cagr": "연 ~15% (2030년까지)", "tickers": ["ARM", "MSFT"]}

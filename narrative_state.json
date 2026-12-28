@@ -5858,6 +5858,21 @@
       "tickers": [
         "BUG"
       ]
+    },
+    "gpubasedjsonparsingacceleration": {
+      "name": "GPU-based JSON Parsing Acceleration",
+      "first_seen": "2026-12-28",
+      "tickers": [
+        "NVDA"
+      ]
+    },
+    "aidebtriskinsurancecostssurge": {
+      "name": "AI Debt & Risk Insurance Costs Surge",
+      "first_seen": "2026-12-28",
+      "tickers": [
+        "PLTR",
+        "BUG"
+      ]
     }
   },
   "seen_tech": {
@@ -12603,6 +12618,14 @@
     },
     "dav1d160concorde": {
       "term": "Dav1d 1.6.0 Concorde",
+      "first_seen": "2026-12-28"
+    },
+    "ditherprogramminglanguage": {
+      "term": "Dither Programming Language",
+      "first_seen": "2026-12-28"
+    },
+    "pocketnt": {
+      "term": "PocketNT",
       "first_seen": "2026-12-28"
     }
   }
