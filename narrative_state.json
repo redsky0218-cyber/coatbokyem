@@ -5889,6 +5889,33 @@
         "USAR",
         "MP"
       ]
+    },
+    "teeiodevicefirmwarelifecyclesecurity": {
+      "name": "TEE-I/O Device Firmware Lifecycle Security",
+      "first_seen": "2026-12-30",
+      "tickers": [
+        "NVDA",
+        "AMD",
+        "INTC"
+      ]
+    },
+    "quantumldpcdecodingviapauliframeadjudication": {
+      "name": "Quantum LDPC Decoding via Pauli-Frame Adjudication",
+      "first_seen": "2026-12-30",
+      "tickers": [
+        "IONQ",
+        "RGTI",
+        "QBTS"
+      ]
+    },
+    "analogpottsoptimizationreconfigurablewtaarrays": {
+      "name": "Analog Potts Optimization & Reconfigurable WTA Arrays",
+      "first_seen": "2026-12-30",
+      "tickers": [
+        "ADI",
+        "TXN",
+        "MCHP"
+      ]
     }
   },
   "seen_tech": {
@@ -12647,6 +12674,22 @@
     "fastmcp": {
       "term": "FastMCP",
       "first_seen": "2026-12-29"
+    },
+    "tdisp": {
+      "term": "TDISP",
+      "first_seen": "2026-12-30"
+    },
+    "pauliframeadjudication": {
+      "term": "Pauli-frame adjudication",
+      "first_seen": "2026-12-30"
+    },
+    "analogpottsoptimization": {
+      "term": "Analog Potts Optimization",
+      "first_seen": "2026-12-30"
+    },
+    "neuralttsmodelmicroscale": {
+      "term": "Neural TTS Model (Micro-scale)",
+      "first_seen": "2026-12-30"
     }
   }
 }
