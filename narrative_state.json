@@ -5933,6 +5933,21 @@
         "PANW",
         "NET"
       ]
+    },
+    "aiagentsecurityautomatedthreatdefense": {
+      "name": "AI Agent Security & Automated Threat Defense",
+      "first_seen": "2026-12-31",
+      "tickers": [
+        "PANW",
+        "CRWD",
+        "FTNT",
+        "RBRK"
+      ]
+    },
+    "nextgenquantumerrorcorrectionsimulation": {
+      "name": "Next-Gen Quantum Error Correction & Simulation",
+      "first_seen": "2026-12-31",
+      "tickers": []
     }
   },
   "seen_tech": {
@@ -12730,6 +12745,18 @@
     },
     "mgnbarchitecture": {
       "term": "mGnB Architecture",
+      "first_seen": "2026-12-31"
+    },
+    "nonhermitianskineffect": {
+      "term": "Non-Hermitian Skin Effect",
+      "first_seen": "2026-12-31"
+    },
+    "magicstatedistillationcodes": {
+      "term": "Magic-state distillation codes",
+      "first_seen": "2026-12-31"
+    },
+    "epsilonnearzeromaterials": {
+      "term": "Epsilon-near-zero materials",
       "first_seen": "2026-12-31"
     }
   }
