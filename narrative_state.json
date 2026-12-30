@@ -5924,6 +5924,15 @@
         "PANW",
         "SAIL"
       ]
+    },
+    "confusedtcplinuxkernelvulnerabilitynetworksecurity": {
+      "name": "ConfusedTCP Linux Kernel Vulnerability & Network Security",
+      "first_seen": "2026-12-31",
+      "tickers": [
+        "CRWD",
+        "PANW",
+        "NET"
+      ]
     }
   },
   "seen_tech": {
@@ -12710,6 +12719,18 @@
     "usermodentkernel": {
       "term": "User-mode NT kernel",
       "first_seen": "2026-12-30"
+    },
+    "x2chamiltonian": {
+      "term": "X2C Hamiltonian",
+      "first_seen": "2026-12-31"
+    },
+    "matrixproductcodes": {
+      "term": "Matrix-Product Codes",
+      "first_seen": "2026-12-31"
+    },
+    "mgnbarchitecture": {
+      "term": "mGnB Architecture",
+      "first_seen": "2026-12-31"
     }
   }
 }
