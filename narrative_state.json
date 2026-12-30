@@ -5916,6 +5916,14 @@
         "TXN",
         "MCHP"
       ]
+    },
+    "aifingerprintingandagenttrackingsoftware": {
+      "name": "AI Fingerprinting and Agent Tracking Software",
+      "first_seen": "2026-12-30",
+      "tickers": [
+        "PANW",
+        "SAIL"
+      ]
     }
   },
   "seen_tech": {
@@ -12689,6 +12697,18 @@
     },
     "neuralttsmodelmicroscale": {
       "term": "Neural TTS Model (Micro-scale)",
+      "first_seen": "2026-12-30"
+    },
+    "confusedtcp": {
+      "term": "ConfusedTCP",
+      "first_seen": "2026-12-30"
+    },
+    "aifingerprintingsoftware": {
+      "term": "AI Fingerprinting Software",
+      "first_seen": "2026-12-30"
+    },
+    "usermodentkernel": {
+      "term": "User-mode NT kernel",
       "first_seen": "2026-12-30"
     }
   }
