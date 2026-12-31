@@ -5948,6 +5948,23 @@
       "name": "Next-Gen Quantum Error Correction & Simulation",
       "first_seen": "2026-12-31",
       "tickers": []
+    },
+    "inplaceneuralnetworkweightsupdatinginnorflash": {
+      "name": "In-Place Neural Network Weights Updating in NOR Flash",
+      "first_seen": "2027-01-01",
+      "tickers": [
+        "MCHP",
+        "ADI"
+      ]
+    },
+    "aiattackagenthoneypotnetworks": {
+      "name": "AI Attack Agent Honeypot Networks",
+      "first_seen": "2027-01-01",
+      "tickers": [
+        "CRWD",
+        "OKTA",
+        "FTNT"
+      ]
     }
   },
   "seen_tech": {
@@ -12758,6 +12775,26 @@
     "epsilonnearzeromaterials": {
       "term": "Epsilon-near-zero materials",
       "first_seen": "2026-12-31"
+    },
+    "inplaceneuralnetworkupdating": {
+      "term": "InPlace Neural Network Updating",
+      "first_seen": "2027-01-01"
+    },
+    "azimuthalhbteffectahbt": {
+      "term": "Azimuthal HBT Effect (AHBT)",
+      "first_seen": "2027-01-01"
+    },
+    "trapmanaihoneypot": {
+      "term": "Trapman AI Honeypot",
+      "first_seen": "2027-01-01"
+    },
+    "cyclotomicquantumdoublecodes": {
+      "term": "Cyclotomic Quantum Double Codes",
+      "first_seen": "2027-01-01"
+    },
+    "energybasedquantumdiffusionmodel": {
+      "term": "Energy-based Quantum Diffusion Model",
+      "first_seen": "2027-01-01"
     }
   }
 }
