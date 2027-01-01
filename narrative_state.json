@@ -5965,6 +5965,22 @@
         "OKTA",
         "FTNT"
       ]
+    },
+    "hybridpostquantumkemcombiners": {
+      "name": "Hybrid Post-Quantum KEM Combiners",
+      "first_seen": "2027-01-01",
+      "tickers": [
+        "CRWD",
+        "OKTA"
+      ]
+    },
+    "aiagenthoneypotsanddefensivetools": {
+      "name": "AI Agent Honeypots and Defensive Tools",
+      "first_seen": "2027-01-01",
+      "tickers": [
+        "CRWD",
+        "OKTA"
+      ]
     }
   },
   "seen_tech": {
@@ -12794,6 +12810,22 @@
     },
     "energybasedquantumdiffusionmodel": {
       "term": "Energy-based Quantum Diffusion Model",
+      "first_seen": "2027-01-01"
+    },
+    "equinox": {
+      "term": "Equinox",
+      "first_seen": "2027-01-01"
+    },
+    "zhimalake": {
+      "term": "Zhima Lake",
+      "first_seen": "2027-01-01"
+    },
+    "softv3": {
+      "term": "SOFT v3",
+      "first_seen": "2027-01-01"
+    },
+    "streamingneutralatomarchitecture": {
+      "term": "Streaming Neutral Atom Architecture",
       "first_seen": "2027-01-01"
     }
   }
