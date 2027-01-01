@@ -12827,6 +12827,18 @@
     "streamingneutralatomarchitecture": {
       "term": "Streaming Neutral Atom Architecture",
       "first_seen": "2027-01-01"
+    },
+    "hybridkemcombiner": {
+      "term": "Hybrid KEM Combiner",
+      "first_seen": "2027-01-02"
+    },
+    "hiddeninductor": {
+      "term": "Hidden Inductor",
+      "first_seen": "2027-01-02"
+    },
+    "krylovholography": {
+      "term": "Krylov Holography",
+      "first_seen": "2027-01-02"
     }
   }
 }
