@@ -5981,6 +5981,21 @@
         "CRWD",
         "OKTA"
       ]
+    },
+    "aiattackagenthoneypotstrapman": {
+      "name": "AI Attack Agent Honeypots (Trapman)",
+      "first_seen": "2027-01-02",
+      "tickers": [
+        "PLTR",
+        "CRDO"
+      ]
+    },
+    "weatherdependentsatelliteqkdprotocolselection": {
+      "name": "Weather-Dependent Satellite QKD Protocol Selection",
+      "first_seen": "2027-01-02",
+      "tickers": [
+        "RDW"
+      ]
     }
   },
   "seen_tech": {
@@ -12838,6 +12853,10 @@
     },
     "krylovholography": {
       "term": "Krylov Holography",
+      "first_seen": "2027-01-02"
+    },
+    "trapman": {
+      "term": "Trapman",
       "first_seen": "2027-01-02"
     }
   }
